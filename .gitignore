@@ -1,0 +1,24 @@
+node_modules/
+dist/
+release/
+coverage/
+test-results/
+playwright-report/
+.local/
+*.log
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+Thumbs.db
+.DS_Store
+
+# Independent local project; not part of Tool Management Neo.
+/tools/duplicate-file-scanner/
+
+/tools/nfc-reader-simulator/output/

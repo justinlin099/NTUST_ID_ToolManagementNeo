@@ -1,0 +1,11 @@
+node_modules
+dist
+release
+.local
+test-results
+package-lock.json
+LICENSE
+documentation/DATABASE-DESIGN.md
+documentation/database/Database-Design.html
+documentation/database/ER-Diagram.svg
+documentation/database/schema.json

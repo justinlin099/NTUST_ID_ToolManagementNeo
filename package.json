@@ -1,0 +1,89 @@
+{
+  "name": "ntust-tool-management-neo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "可離線使用的開源工廠工具借還管理系統",
+  "license": "GPL-3.0-only",
+  "author": "NTUST Tool Management Neo contributors",
+  "main": "dist/main/index.cjs",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "vite build && node scripts/build-main.mjs && node scripts/notices.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "test:e2e": "playwright test",
+    "start": "electron .",
+    "format": "prettier --write .github src tests scripts tools/nfc-reader-simulator *.ts *.json documentation README.md firmware/README.md",
+    "format:check": "prettier --check .github src tests scripts tools/nfc-reader-simulator *.ts *.json documentation README.md firmware/README.md",
+    "smoke:package": "node scripts/smoke-package.mjs",
+    "smoke:short-path": "node scripts/smoke-short-path.mjs",
+    "verify:package": "node scripts/verify-package.mjs",
+    "package": "npm run build && electron-builder --win nsis portable",
+    "package:source": "powershell.exe -NoProfile -File scripts/package-source.ps1",
+    "docs:database:schema": "node --import tsx scripts/export-database-schema.mts",
+    "docs:database": "npm run docs:database:schema && python scripts/generate-database-docs.py",
+    "docs:database:pdf": "node scripts/render-database-docs.mjs",
+    "postinstall": "node scripts/check-native.mjs"
+  },
+  "build": {
+    "appId": "tw.edu.ntust.id.toolmanagementneo",
+    "productName": "Tool Management Neo",
+    "electronDist": "node_modules/electron/dist",
+    "npmRebuild": false,
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "package.json",
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.md",
+      "README.md",
+      "documentation/**/*"
+    ],
+    "asarUnpack": [
+      "**/*.node"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "signExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true
+    },
+    "portable": {
+      "artifactName": "ToolManagementNeo-${version}-portable.exe"
+    }
+  },
+  "devDependencies": {
+    "@electron/asar": "3.4.1",
+    "@playwright/test": "^1.64.1",
+    "@types/node": "^26.6.5",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "electron": "^45.1.0",
+    "electron-builder": "^26.18.0",
+    "esbuild": "^0.28.2",
+    "prettier": "^3.9.10",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.5"
+  },
+  "dependencies": {
+    "lucide-react": "^1.62.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "serialport": "^13.0.0",
+    "zod": "^4.6.7"
+  }
+}

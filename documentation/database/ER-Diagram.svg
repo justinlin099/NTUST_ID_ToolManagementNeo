@@ -1,0 +1,209 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2150" height="1510" viewBox="0 0 2150 1510">
+<style>text{font-family:"Microsoft JhengHei","Segoe UI",sans-serif;fill:#1e293b}.edge{fill:none;stroke:#475569;stroke-width:2.4;stroke-linejoin:round}.logical{stroke:#a16207;stroke-dasharray:8 6}.label{font-size:17px;paint-order:stroke;stroke:white;stroke-width:7;stroke-linejoin:round}.field{font-family:Consolas,"Microsoft JhengHei",monospace;font-size:18px}.cardinality{font-size:18px;font-weight:700;paint-order:stroke;stroke:white;stroke-width:7}</style>
+<rect width="100%" height="100%" fill="white"/>
+<text x="50" y="54" font-size="33" font-weight="700">Tool Management Neo - ER 圖</text>
+<text x="50" y="91" font-size="21">0.1.0 · Schema 1 · 2026-11-29 · 13 張基礎表 + 1 張移轉時建立的表 · 73 欄位</text>
+<text x="50" y="126" font-size="18">實線：宣告的外鍵　虛線：程式邏輯對應（沒有外鍵）　1／0..1：每個子列的父列數　0..N：每個父列的子列數</text>
+<path d="M 460,276.5 L 515,276.5 L 515,339 L 575,339.0" class="edge "/>
+<text x="478" y="266.5" class="cardinality">1</text>
+<text x="536" y="329.0" class="cardinality">0..N</text>
+<text x="468" y="303" class="label">member_id</text>
+<path d="M 985,339.0 L 1040,339 L 1040,251.5 L 1100,251.5" class="edge "/>
+<text x="1003" y="329.0" class="cardinality">1</text>
+<text x="1061" y="241.5" class="cardinality">0..N</text>
+<text x="1000" y="310" class="label">loan_id</text>
+<path d="M 1510,251.5 L 1568,251.5 L 1568,289 L 1625,289.0" class="edge "/>
+<text x="1528" y="241.5" class="cardinality">1</text>
+<text x="1586" y="279.0" class="cardinality">0..N</text>
+<text x="1530" y="310" class="label">item_id</text>
+<path d="M 255.0,403 L 255.0,670" class="edge "/>
+<text x="267.0" y="430" class="cardinality">1</text>
+<text x="267.0" y="655" class="cardinality">0..N</text>
+<text x="270" y="555" class="label">member_id</text>
+<path d="M 780.0,670 L 780.0,528" class="edge "/>
+<text x="792.0" y="655" class="cardinality">0..1</text>
+<text x="792.0" y="555" class="cardinality">0..N</text>
+<text x="795" y="590" class="label">staff_id</text>
+<path d="M 1305.0,670 L 1305.0,353" class="edge "/>
+<text x="1317.0" y="655" class="cardinality">0..1</text>
+<text x="1317.0" y="380" class="cardinality">0..N</text>
+<text x="1320" y="520" class="label">tool_id</text>
+<path d="M 780.0,670 L 780,565 L 1830,565 L 1830.0,428" class="edge "/>
+<text x="792.0" y="655" class="cardinality">0..1</text>
+<text x="1842.0" y="455" class="cardinality">0..N</text>
+<text x="1430" y="553" class="label">staff_id</text>
+<path d="M 780.0,873 L 780,1010 L 1830,1010 L 1830.0,848" class="edge "/>
+<text x="792.0" y="900" class="cardinality">1</text>
+<text x="1842.0" y="875" class="cardinality">0..N</text>
+<text x="1220" y="998" class="label">staff_id</text>
+<path d="M 575,771.5 L 520,771.5 L 520,784 L 460,784.0" class="edge logical"/>
+<text x="536" y="761.5" class="cardinality">0..1</text>
+<text x="478" y="774.0" class="cardinality">0..N</text>
+<text x="463" y="815" class="label">bound_by</text>
+<path d="M 575,771.5 L 535,771.5 L 535,1085 L 550,1085 L 550.0,1130" class="edge logical"/>
+<text x="536" y="761.5" class="cardinality">0..1</text>
+<text x="562.0" y="1115" class="cardinality">0..N</text>
+<text x="479" y="1067" class="label">actor</text>
+<path d="M 900.0,1283 L 900,1390 L 1250,1390 L 1250.0,1333" class="edge logical"/>
+<text x="912.0" y="1310" class="cardinality">0..1</text>
+<text x="1262.0" y="1360" class="cardinality">0..N</text>
+<text x="1000" y="1380" class="label">import_id</text>
+<g id="table-app_migrations"><rect x="1790" y="1130" width="320" height="128" rx="8" fill="white" stroke="#536579" stroke-width="2" /><path d="M1798,1130 H2102 Q2110,1130 2110,1138 V1189 H1790 V1138 Q1790,1130 1798,1130" fill="#536579"/>
+<text x="1805" y="1155" style="fill:white" font-size="22" font-weight="700">app_migrations</text><text x="1805" y="1179" style="fill:#e2e8f0" font-size="17">一次性更新標記</text>
+<rect x="1792" y="1194" width="316" height="25" fill="#f3f6f9"/>
+<text x="1804" y="1212" class="field">name</text><text x="1960" y="1212" font-size="16" fill="#64748b">TEXT</text><text x="2050" y="1212" font-size="15" font-weight="700">PK</text>
+<text x="1804" y="1237" class="field">at</text><text x="1960" y="1237" font-size="16" fill="#64748b">TEXT</text><text x="2050" y="1237" font-size="15" font-weight="700"></text>
+</g>
+<g id="table-audit"><rect x="390" y="1130" width="320" height="203" rx="8" fill="white" stroke="#536579" stroke-width="2" /><path d="M398,1130 H702 Q710,1130 710,1138 V1189 H390 V1138 Q390,1130 398,1130" fill="#536579"/>
+<text x="405" y="1155" style="fill:white" font-size="22" font-weight="700">audit</text><text x="405" y="1179" style="fill:#e2e8f0" font-size="17">操作紀錄</text>
+<rect x="392" y="1194" width="316" height="25" fill="#f3f6f9"/>
+<text x="404" y="1212" class="field">id</text><text x="560" y="1212" font-size="16" fill="#64748b">TEXT</text><text x="650" y="1212" font-size="15" font-weight="700">PK</text>
+<text x="404" y="1237" class="field">at</text><text x="560" y="1237" font-size="16" fill="#64748b">TEXT</text><text x="650" y="1237" font-size="15" font-weight="700"></text>
+<rect x="392" y="1244" width="316" height="25" fill="#f3f6f9"/>
+<text x="404" y="1262" class="field">actor</text><text x="560" y="1262" font-size="16" fill="#64748b">TEXT</text><text x="650" y="1262" font-size="15" font-weight="700"></text>
+<text x="404" y="1287" class="field">action</text><text x="560" y="1287" font-size="16" fill="#64748b">TEXT</text><text x="650" y="1287" font-size="15" font-weight="700"></text>
+<rect x="392" y="1294" width="316" height="25" fill="#f3f6f9"/>
+<text x="404" y="1312" class="field">detail</text><text x="560" y="1312" font-size="16" fill="#64748b">TEXT</text><text x="650" y="1312" font-size="15" font-weight="700"></text>
+</g>
+<g id="table-cards"><rect x="50" y="670" width="410" height="228" rx="8" fill="white" stroke="#243b53" stroke-width="2" /><path d="M58,670 H452 Q460,670 460,678 V729 H50 V678 Q50,670 58,670" fill="#243b53"/>
+<text x="65" y="695" style="fill:white" font-size="22" font-weight="700">cards</text><text x="65" y="719" style="fill:#e2e8f0" font-size="17">學生卡綁定</text>
+<rect x="52" y="734" width="406" height="25" fill="#f3f6f9"/>
+<text x="64" y="752" class="field">uid</text><text x="310" y="752" font-size="16" fill="#64748b">TEXT</text><text x="400" y="752" font-size="15" font-weight="700">PK</text>
+<text x="64" y="777" class="field">member_id</text><text x="310" y="777" font-size="16" fill="#64748b">TEXT</text><text x="400" y="777" font-size="15" font-weight="700">FK</text>
+<rect x="52" y="784" width="406" height="25" fill="#f3f6f9"/>
+<text x="64" y="802" class="field">active</text><text x="310" y="802" font-size="16" fill="#64748b">INTEGER</text><text x="400" y="802" font-size="15" font-weight="700"></text>
+<text x="64" y="827" class="field">bound_at</text><text x="310" y="827" font-size="16" fill="#64748b">TEXT</text><text x="400" y="827" font-size="15" font-weight="700"></text>
+<rect x="52" y="834" width="406" height="25" fill="#f3f6f9"/>
+<text x="64" y="852" class="field">bound_by</text><text x="310" y="852" font-size="16" fill="#64748b">TEXT</text><text x="400" y="852" font-size="15" font-weight="700"></text>
+<text x="64" y="877" class="field">revoked_at</text><text x="310" y="877" font-size="16" fill="#64748b">TEXT</text><text x="400" y="877" font-size="15" font-weight="700"></text>
+</g>
+<g id="table-legacy_imports"><rect x="740" y="1130" width="320" height="153" rx="8" fill="white" stroke="#536579" stroke-width="2" /><path d="M748,1130 H1052 Q1060,1130 1060,1138 V1189 H740 V1138 Q740,1130 748,1130" fill="#536579"/>
+<text x="755" y="1155" style="fill:white" font-size="22" font-weight="700">legacy_imports</text><text x="755" y="1179" style="fill:#e2e8f0" font-size="17">舊庫移轉批次</text>
+<rect x="742" y="1194" width="316" height="25" fill="#f3f6f9"/>
+<text x="754" y="1212" class="field">fingerprint</text><text x="910" y="1212" font-size="16" fill="#64748b">TEXT</text><text x="1000" y="1212" font-size="15" font-weight="700">PK</text>
+<text x="754" y="1237" class="field">at</text><text x="910" y="1237" font-size="16" fill="#64748b">TEXT</text><text x="1000" y="1237" font-size="15" font-weight="700"></text>
+<rect x="742" y="1244" width="316" height="25" fill="#f3f6f9"/>
+<text x="754" y="1262" class="field">report</text><text x="910" y="1262" font-size="16" fill="#64748b">TEXT</text><text x="1000" y="1262" font-size="15" font-weight="700"></text>
+</g>
+<g id="table-legacy_raw"><rect x="1090" y="1130" width="320" height="203" rx="8" fill="white" stroke="#6d477d" stroke-width="2" stroke-dasharray="7 5"/><path d="M1098,1130 H1402 Q1410,1130 1410,1138 V1189 H1090 V1138 Q1090,1130 1098,1130" fill="#6d477d"/>
+<text x="1105" y="1155" style="fill:white" font-size="22" font-weight="700">legacy_raw</text><text x="1105" y="1179" style="fill:#e2e8f0" font-size="17">舊庫原文（移轉時建立）</text>
+<rect x="1092" y="1194" width="316" height="25" fill="#f3f6f9"/>
+<text x="1104" y="1212" class="field">id</text><text x="1260" y="1212" font-size="16" fill="#64748b">TEXT</text><text x="1350" y="1212" font-size="15" font-weight="700">PK</text>
+<text x="1104" y="1237" class="field">import_id</text><text x="1260" y="1237" font-size="16" fill="#64748b">TEXT</text><text x="1350" y="1237" font-size="15" font-weight="700"></text>
+<rect x="1092" y="1244" width="316" height="25" fill="#f3f6f9"/>
+<text x="1104" y="1262" class="field">source_table</text><text x="1260" y="1262" font-size="16" fill="#64748b">TEXT</text><text x="1350" y="1262" font-size="15" font-weight="700"></text>
+<text x="1104" y="1287" class="field">source_row</text><text x="1260" y="1287" font-size="16" fill="#64748b">INTEGER</text><text x="1350" y="1287" font-size="15" font-weight="700"></text>
+<rect x="1092" y="1294" width="316" height="25" fill="#f3f6f9"/>
+<text x="1104" y="1312" class="field">raw_json</text><text x="1260" y="1312" font-size="16" fill="#64748b">TEXT</text><text x="1350" y="1312" font-size="15" font-weight="700"></text>
+</g>
+<g id="table-loan_items"><rect x="1100" y="150" width="410" height="203" rx="8" fill="white" stroke="#243b53" stroke-width="2" /><path d="M1108,150 H1502 Q1510,150 1510,158 V209 H1100 V158 Q1100,150 1108,150" fill="#243b53"/>
+<text x="1115" y="175" style="fill:white" font-size="22" font-weight="700">loan_items</text><text x="1115" y="199" style="fill:#e2e8f0" font-size="17">借用明細</text>
+<rect x="1102" y="214" width="406" height="25" fill="#f3f6f9"/>
+<text x="1114" y="232" class="field">id</text><text x="1360" y="232" font-size="16" fill="#64748b">TEXT</text><text x="1450" y="232" font-size="15" font-weight="700">PK</text>
+<text x="1114" y="257" class="field">loan_id</text><text x="1360" y="257" font-size="16" fill="#64748b">TEXT</text><text x="1450" y="257" font-size="15" font-weight="700">FK</text>
+<rect x="1102" y="264" width="406" height="25" fill="#f3f6f9"/>
+<text x="1114" y="282" class="field">tool_id</text><text x="1360" y="282" font-size="16" fill="#64748b">TEXT</text><text x="1450" y="282" font-size="15" font-weight="700">FK</text>
+<text x="1114" y="307" class="field">tool_name</text><text x="1360" y="307" font-size="16" fill="#64748b">TEXT</text><text x="1450" y="307" font-size="15" font-weight="700"></text>
+<rect x="1102" y="314" width="406" height="25" fill="#f3f6f9"/>
+<text x="1114" y="332" class="field">quantity</text><text x="1360" y="332" font-size="16" fill="#64748b">INTEGER</text><text x="1450" y="332" font-size="15" font-weight="700"></text>
+</g>
+<g id="table-loans"><rect x="575" y="150" width="410" height="378" rx="8" fill="white" stroke="#243b53" stroke-width="2" /><path d="M583,150 H977 Q985,150 985,158 V209 H575 V158 Q575,150 583,150" fill="#243b53"/>
+<text x="590" y="175" style="fill:white" font-size="22" font-weight="700">loans</text><text x="590" y="199" style="fill:#e2e8f0" font-size="17">借用單</text>
+<rect x="577" y="214" width="406" height="25" fill="#f3f6f9"/>
+<text x="589" y="232" class="field">id</text><text x="835" y="232" font-size="16" fill="#64748b">TEXT</text><text x="925" y="232" font-size="15" font-weight="700">PK</text>
+<text x="589" y="257" class="field">member_id</text><text x="835" y="257" font-size="16" fill="#64748b">TEXT</text><text x="925" y="257" font-size="15" font-weight="700">FK</text>
+<rect x="577" y="264" width="406" height="25" fill="#f3f6f9"/>
+<text x="589" y="282" class="field">member_name</text><text x="835" y="282" font-size="16" fill="#64748b">TEXT</text><text x="925" y="282" font-size="15" font-weight="700"></text>
+<text x="589" y="307" class="field">student_no</text><text x="835" y="307" font-size="16" fill="#64748b">TEXT</text><text x="925" y="307" font-size="15" font-weight="700"></text>
+<rect x="577" y="314" width="406" height="25" fill="#f3f6f9"/>
+<text x="589" y="332" class="field">phone</text><text x="835" y="332" font-size="16" fill="#64748b">TEXT</text><text x="925" y="332" font-size="15" font-weight="700"></text>
+<text x="589" y="357" class="field">borrowed_at</text><text x="835" y="357" font-size="16" fill="#64748b">TEXT</text><text x="925" y="357" font-size="15" font-weight="700"></text>
+<rect x="577" y="364" width="406" height="25" fill="#f3f6f9"/>
+<text x="589" y="382" class="field">due_at</text><text x="835" y="382" font-size="16" fill="#64748b">TEXT</text><text x="925" y="382" font-size="15" font-weight="700"></text>
+<text x="589" y="407" class="field">staff_id</text><text x="835" y="407" font-size="16" fill="#64748b">TEXT</text><text x="925" y="407" font-size="15" font-weight="700">FK</text>
+<rect x="577" y="414" width="406" height="25" fill="#f3f6f9"/>
+<text x="589" y="432" class="field">staff_name</text><text x="835" y="432" font-size="16" fill="#64748b">TEXT</text><text x="925" y="432" font-size="15" font-weight="700"></text>
+<text x="589" y="457" class="field">note</text><text x="835" y="457" font-size="16" fill="#64748b">TEXT</text><text x="925" y="457" font-size="15" font-weight="700"></text>
+<rect x="577" y="464" width="406" height="25" fill="#f3f6f9"/>
+<text x="589" y="482" class="field">legacy</text><text x="835" y="482" font-size="16" fill="#64748b">INTEGER</text><text x="925" y="482" font-size="15" font-weight="700"></text>
+<text x="589" y="507" class="field">request_id</text><text x="835" y="507" font-size="16" fill="#64748b">TEXT</text><text x="925" y="507" font-size="15" font-weight="700">UQ</text>
+</g>
+<g id="table-members"><rect x="50" y="150" width="410" height="253" rx="8" fill="white" stroke="#243b53" stroke-width="2" /><path d="M58,150 H452 Q460,150 460,158 V209 H50 V158 Q50,150 58,150" fill="#243b53"/>
+<text x="65" y="175" style="fill:white" font-size="22" font-weight="700">members</text><text x="65" y="199" style="fill:#e2e8f0" font-size="17">學生</text>
+<rect x="52" y="214" width="406" height="25" fill="#f3f6f9"/>
+<text x="64" y="232" class="field">id</text><text x="310" y="232" font-size="16" fill="#64748b">TEXT</text><text x="400" y="232" font-size="15" font-weight="700">PK</text>
+<text x="64" y="257" class="field">student_no</text><text x="310" y="257" font-size="16" fill="#64748b">TEXT</text><text x="400" y="257" font-size="15" font-weight="700">UQ</text>
+<rect x="52" y="264" width="406" height="25" fill="#f3f6f9"/>
+<text x="64" y="282" class="field">name</text><text x="310" y="282" font-size="16" fill="#64748b">TEXT</text><text x="400" y="282" font-size="15" font-weight="700"></text>
+<text x="64" y="307" class="field">phone</text><text x="310" y="307" font-size="16" fill="#64748b">TEXT</text><text x="400" y="307" font-size="15" font-weight="700"></text>
+<rect x="52" y="314" width="406" height="25" fill="#f3f6f9"/>
+<text x="64" y="332" class="field">department</text><text x="310" y="332" font-size="16" fill="#64748b">TEXT</text><text x="400" y="332" font-size="15" font-weight="700"></text>
+<text x="64" y="357" class="field">enabled</text><text x="310" y="357" font-size="16" fill="#64748b">INTEGER</text><text x="400" y="357" font-size="15" font-weight="700"></text>
+<rect x="52" y="364" width="406" height="25" fill="#f3f6f9"/>
+<text x="64" y="382" class="field">created_at</text><text x="310" y="382" font-size="16" fill="#64748b">TEXT</text><text x="400" y="382" font-size="15" font-weight="700"></text>
+</g>
+<g id="table-returns"><rect x="1625" y="150" width="410" height="278" rx="8" fill="white" stroke="#243b53" stroke-width="2" /><path d="M1633,150 H2027 Q2035,150 2035,158 V209 H1625 V158 Q1625,150 1633,150" fill="#243b53"/>
+<text x="1640" y="175" style="fill:white" font-size="22" font-weight="700">returns</text><text x="1640" y="199" style="fill:#e2e8f0" font-size="17">歸還明細</text>
+<rect x="1627" y="214" width="406" height="25" fill="#f3f6f9"/>
+<text x="1639" y="232" class="field">id</text><text x="1885" y="232" font-size="16" fill="#64748b">TEXT</text><text x="1975" y="232" font-size="15" font-weight="700">PK</text>
+<text x="1639" y="257" class="field">item_id</text><text x="1885" y="257" font-size="16" fill="#64748b">TEXT</text><text x="1975" y="257" font-size="15" font-weight="700">FK</text>
+<rect x="1627" y="264" width="406" height="25" fill="#f3f6f9"/>
+<text x="1639" y="282" class="field">quantity</text><text x="1885" y="282" font-size="16" fill="#64748b">INTEGER</text><text x="1975" y="282" font-size="15" font-weight="700"></text>
+<text x="1639" y="307" class="field">returned_at</text><text x="1885" y="307" font-size="16" fill="#64748b">TEXT</text><text x="1975" y="307" font-size="15" font-weight="700"></text>
+<rect x="1627" y="314" width="406" height="25" fill="#f3f6f9"/>
+<text x="1639" y="332" class="field">staff_id</text><text x="1885" y="332" font-size="16" fill="#64748b">TEXT</text><text x="1975" y="332" font-size="15" font-weight="700">FK</text>
+<text x="1639" y="357" class="field">staff_name</text><text x="1885" y="357" font-size="16" fill="#64748b">TEXT</text><text x="1975" y="357" font-size="15" font-weight="700"></text>
+<rect x="1627" y="364" width="406" height="25" fill="#f3f6f9"/>
+<text x="1639" y="382" class="field">note</text><text x="1885" y="382" font-size="16" fill="#64748b">TEXT</text><text x="1975" y="382" font-size="15" font-weight="700"></text>
+<text x="1639" y="407" class="field">request_id</text><text x="1885" y="407" font-size="16" fill="#64748b">TEXT</text><text x="1975" y="407" font-size="15" font-weight="700"></text>
+</g>
+<g id="table-schema_version"><rect x="1440" y="1130" width="320" height="103" rx="8" fill="white" stroke="#536579" stroke-width="2" /><path d="M1448,1130 H1752 Q1760,1130 1760,1138 V1189 H1440 V1138 Q1440,1130 1448,1130" fill="#536579"/>
+<text x="1455" y="1155" style="fill:white" font-size="22" font-weight="700">schema_version</text><text x="1455" y="1179" style="fill:#e2e8f0" font-size="17">結構版本</text>
+<rect x="1442" y="1194" width="316" height="25" fill="#f3f6f9"/>
+<text x="1454" y="1212" class="field">version</text><text x="1610" y="1212" font-size="16" fill="#64748b">INTEGER</text><text x="1700" y="1212" font-size="15" font-weight="700">PK</text>
+</g>
+<g id="table-settings"><rect x="40" y="1130" width="320" height="128" rx="8" fill="white" stroke="#536579" stroke-width="2" /><path d="M48,1130 H352 Q360,1130 360,1138 V1189 H40 V1138 Q40,1130 48,1130" fill="#536579"/>
+<text x="55" y="1155" style="fill:white" font-size="22" font-weight="700">settings</text><text x="55" y="1179" style="fill:#e2e8f0" font-size="17">系統設定</text>
+<rect x="42" y="1194" width="316" height="25" fill="#f3f6f9"/>
+<text x="54" y="1212" class="field">key</text><text x="210" y="1212" font-size="16" fill="#64748b">TEXT</text><text x="300" y="1212" font-size="15" font-weight="700">PK</text>
+<text x="54" y="1237" class="field">value</text><text x="210" y="1237" font-size="16" fill="#64748b">TEXT</text><text x="300" y="1237" font-size="15" font-weight="700"></text>
+</g>
+<g id="table-staff"><rect x="575" y="670" width="410" height="203" rx="8" fill="white" stroke="#243b53" stroke-width="2" /><path d="M583,670 H977 Q985,670 985,678 V729 H575 V678 Q575,670 583,670" fill="#243b53"/>
+<text x="590" y="695" style="fill:white" font-size="22" font-weight="700">staff</text><text x="590" y="719" style="fill:#e2e8f0" font-size="17">助教與管理員</text>
+<rect x="577" y="734" width="406" height="25" fill="#f3f6f9"/>
+<text x="589" y="752" class="field">id</text><text x="835" y="752" font-size="16" fill="#64748b">TEXT</text><text x="925" y="752" font-size="15" font-weight="700">PK</text>
+<text x="589" y="777" class="field">name</text><text x="835" y="777" font-size="16" fill="#64748b">TEXT</text><text x="925" y="777" font-size="15" font-weight="700">UQ</text>
+<rect x="577" y="784" width="406" height="25" fill="#f3f6f9"/>
+<text x="589" y="802" class="field">password_hash</text><text x="835" y="802" font-size="16" fill="#64748b">TEXT</text><text x="925" y="802" font-size="15" font-weight="700"></text>
+<text x="589" y="827" class="field">role</text><text x="835" y="827" font-size="16" fill="#64748b">TEXT</text><text x="925" y="827" font-size="15" font-weight="700"></text>
+<rect x="577" y="834" width="406" height="25" fill="#f3f6f9"/>
+<text x="589" y="852" class="field">enabled</text><text x="835" y="852" font-size="16" fill="#64748b">INTEGER</text><text x="925" y="852" font-size="15" font-weight="700"></text>
+</g>
+<g id="table-staff_cards"><rect x="1625" y="670" width="410" height="178" rx="8" fill="white" stroke="#243b53" stroke-width="2" /><path d="M1633,670 H2027 Q2035,670 2035,678 V729 H1625 V678 Q1625,670 1633,670" fill="#243b53"/>
+<text x="1640" y="695" style="fill:white" font-size="22" font-weight="700">staff_cards</text><text x="1640" y="719" style="fill:#e2e8f0" font-size="17">助教卡綁定</text>
+<rect x="1627" y="734" width="406" height="25" fill="#f3f6f9"/>
+<text x="1639" y="752" class="field">uid</text><text x="1885" y="752" font-size="16" fill="#64748b">TEXT</text><text x="1975" y="752" font-size="15" font-weight="700">PK</text>
+<text x="1639" y="777" class="field">staff_id</text><text x="1885" y="777" font-size="16" fill="#64748b">TEXT</text><text x="1975" y="777" font-size="15" font-weight="700">FK</text>
+<rect x="1627" y="784" width="406" height="25" fill="#f3f6f9"/>
+<text x="1639" y="802" class="field">active</text><text x="1885" y="802" font-size="16" fill="#64748b">INTEGER</text><text x="1975" y="802" font-size="15" font-weight="700"></text>
+<text x="1639" y="827" class="field">bound_at</text><text x="1885" y="827" font-size="16" fill="#64748b">TEXT</text><text x="1975" y="827" font-size="15" font-weight="700"></text>
+</g>
+<g id="table-tools"><rect x="1100" y="670" width="410" height="278" rx="8" fill="white" stroke="#243b53" stroke-width="2" /><path d="M1108,670 H1502 Q1510,670 1510,678 V729 H1100 V678 Q1100,670 1108,670" fill="#243b53"/>
+<text x="1115" y="695" style="fill:white" font-size="22" font-weight="700">tools</text><text x="1115" y="719" style="fill:#e2e8f0" font-size="17">工具庫存</text>
+<rect x="1102" y="734" width="406" height="25" fill="#f3f6f9"/>
+<text x="1114" y="752" class="field">id</text><text x="1360" y="752" font-size="16" fill="#64748b">TEXT</text><text x="1450" y="752" font-size="15" font-weight="700">PK</text>
+<text x="1114" y="777" class="field">name</text><text x="1360" y="777" font-size="16" fill="#64748b">TEXT</text><text x="1450" y="777" font-size="15" font-weight="700">UQ</text>
+<rect x="1102" y="784" width="406" height="25" fill="#f3f6f9"/>
+<text x="1114" y="802" class="field">category</text><text x="1360" y="802" font-size="16" fill="#64748b">TEXT</text><text x="1450" y="802" font-size="15" font-weight="700"></text>
+<text x="1114" y="827" class="field">total</text><text x="1360" y="827" font-size="16" fill="#64748b">INTEGER</text><text x="1450" y="827" font-size="15" font-weight="700"></text>
+<rect x="1102" y="834" width="406" height="25" fill="#f3f6f9"/>
+<text x="1114" y="852" class="field">valuable</text><text x="1360" y="852" font-size="16" fill="#64748b">INTEGER</text><text x="1450" y="852" font-size="15" font-weight="700"></text>
+<text x="1114" y="877" class="field">quick</text><text x="1360" y="877" font-size="16" fill="#64748b">INTEGER</text><text x="1450" y="877" font-size="15" font-weight="700"></text>
+<rect x="1102" y="884" width="406" height="25" fill="#f3f6f9"/>
+<text x="1114" y="902" class="field">enabled</text><text x="1360" y="902" font-size="16" fill="#64748b">INTEGER</text><text x="1450" y="902" font-size="15" font-weight="700"></text>
+<text x="1114" y="927" class="field">note</text><text x="1360" y="927" font-size="16" fill="#64748b">TEXT</text><text x="1450" y="927" font-size="15" font-weight="700"></text>
+</g>
+<text x="50" y="1090" font-size="22" font-weight="700">設定、操作紀錄與移轉／版本控制</text>
+<text x="50" y="1443" font-size="18">PK 主鍵 · FK 宣告外鍵 · UQ 單欄 UNIQUE；returns 另有 UNIQUE(item_id, request_id)。空值、預設值與 CHECK 請見欄位字典。</text>
+<text x="50" y="1475" font-size="18">audit.actor 可為 kiosk；cards.bound_by、audit.actor、legacy_raw.import_id 均沒有宣告外鍵。圖塊與笑話是 settings.value 內的 JSON。</text>
+</svg>

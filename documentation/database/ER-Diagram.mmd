@@ -1,0 +1,114 @@
+erDiagram
+    direction LR
+    %% Physical foreign keys only. All child tables have their own primary keys.
+    %% legacy_raw exists only after a legacy import. Logical links are documented separately.
+    %% Additional composite uniqueness: returns(item_id, request_id).
+    app_migrations {
+        TEXT name PK
+        TEXT at
+    }
+    audit {
+        TEXT id PK
+        TEXT at
+        TEXT actor
+        TEXT action
+        TEXT detail
+    }
+    cards {
+        TEXT uid PK
+        TEXT member_id FK
+        INTEGER active
+        TEXT bound_at
+        TEXT bound_by
+        TEXT revoked_at
+    }
+    legacy_imports {
+        TEXT fingerprint PK
+        TEXT at
+        TEXT report
+    }
+    legacy_raw {
+        TEXT id PK
+        TEXT import_id
+        TEXT source_table
+        INTEGER source_row
+        TEXT raw_json
+    }
+    loan_items {
+        TEXT id PK
+        TEXT loan_id FK
+        TEXT tool_id FK
+        TEXT tool_name
+        INTEGER quantity
+    }
+    loans {
+        TEXT id PK
+        TEXT member_id FK
+        TEXT member_name
+        TEXT student_no
+        TEXT phone
+        TEXT borrowed_at
+        TEXT due_at
+        TEXT staff_id FK
+        TEXT staff_name
+        TEXT note
+        INTEGER legacy
+        TEXT request_id UK
+    }
+    members {
+        TEXT id PK
+        TEXT student_no UK
+        TEXT name
+        TEXT phone
+        TEXT department
+        INTEGER enabled
+        TEXT created_at
+    }
+    returns {
+        TEXT id PK
+        TEXT item_id FK
+        INTEGER quantity
+        TEXT returned_at
+        TEXT staff_id FK
+        TEXT staff_name
+        TEXT note
+        TEXT request_id
+    }
+    schema_version {
+        INTEGER version PK
+    }
+    settings {
+        TEXT key PK
+        TEXT value
+    }
+    staff {
+        TEXT id PK
+        TEXT name UK
+        TEXT password_hash
+        TEXT role
+        INTEGER enabled
+    }
+    staff_cards {
+        TEXT uid PK
+        TEXT staff_id FK
+        INTEGER active
+        TEXT bound_at
+    }
+    tools {
+        TEXT id PK
+        TEXT name UK
+        TEXT category
+        INTEGER total
+        INTEGER valuable
+        INTEGER quick
+        INTEGER enabled
+        TEXT note
+    }
+    members ||..o{ cards : "FK member_id"
+    tools |o..o{ loan_items : "FK tool_id"
+    loans ||..o{ loan_items : "FK loan_id"
+    staff |o..o{ loans : "FK staff_id"
+    members ||..o{ loans : "FK member_id"
+    staff |o..o{ returns : "FK staff_id"
+    loan_items ||..o{ returns : "FK item_id"
+    staff ||..o{ staff_cards : "FK staff_id"
