@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
-import { mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { mkdtempSync, readFileSync, readdirSync, realpathSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { Store } from '../src/main/store';
@@ -37,7 +37,7 @@ test('一鍵封存的資料庫與 CSV 一致、保留部分歸還及笑話原文
     writeFileSync(join(root, 'existing.txt'), 'keep');
     const expected = store.loans();
     const folder = await createArchive(store, admin.id, root);
-    assert.equal(dirname(folder), root);
+    assert.equal(realpathSync.native(dirname(folder)), realpathSync.native(root));
     assert.equal(readFileSync(join(root, 'existing.txt'), 'utf8'), 'keep');
     assert.deepEqual(validateBackup(join(folder, 'ToolManagementNeo.db')), { version: 1 });
     const snapshot = new Store(join(folder, 'ToolManagementNeo.db'));
